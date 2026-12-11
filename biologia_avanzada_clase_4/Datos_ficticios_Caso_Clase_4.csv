@@ -1,0 +1,5 @@
+Condicion,pERK_ERK_indice_5min,ARNm_por_celula_indice_60min,Proteina_por_celula_indice_180min,ATP_por_celula_indice_15min
+Basal,1,1,1,1
+L,3,2,1.8,1
+L_X,3,2,0.7,0.95
+L_Y,2.6,1.6,1.1,0.65
